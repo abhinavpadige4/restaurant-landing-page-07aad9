@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="La Bella Cucina - A modern Italian restaurant serving handcrafted pasta, wood-fired pizza, and seasonal dishes." />
+  <title>La Bella Cucina | Modern Italian Restaurant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#top" class="brand">La Bella Cucina</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Est. 1987 · Wood-Fired &amp; Handcrafted</p>
+        <h1 class="hero-title">La Bella Cucina</h1>
+        <p class="hero-tagline">Authentic Italian flavors, seasonal ingredients, and a warm table waiting for you.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">View Our Menu</a>
+          <a href="#contact" class="btn btn-secondary">Reserve a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <h2 class="section-title">Our Featured Menu</h2>
+        <p class="section-subtitle">Handcrafted daily with the freshest seasonal ingredients.</p>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-card-img" aria-hidden="true">🍝</div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-item-name">Spaghetti Carbonara</h3>
+                <span class="menu-price">$18</span>
+              </div>
+              <p class="menu-desc">Crispy guanciale, farm eggs, pecorino romano, and cracked black pepper.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-card-img" aria-hidden="true">🍕</div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-item-name">Margherita Pizza</h3>
+                <span class="menu-price">$16</span>
+              </div>
+              <p class="menu-desc">San Marzano tomatoes, fresh mozzarella, basil, and extra-virgin olive oil.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-card-img" aria-hidden="true">🥗</div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-item-name">Burrata &amp; Heirloom Tomato</h3>
+                <span class="menu-price">$14</span>
+              </div>
+              <p class="menu-desc">Creamy burrata, heirloom tomatoes, basil oil, and aged balsamic.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-card-img" aria-hidden="true">🍝</div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-item-name">Tagliatelle al Ragù</h3>
+                <span class="menu-price">$21</span>
+              </div>
+              <p class="menu-desc">Slow-braised beef ragù, hand-cut tagliatelle, and shaved parmesan.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-card-img" aria-hidden="true">🍰</div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-item-name">Tiramisu</h3>
+                <span class="menu-price">$9</span>
+              </div>
+              <p class="menu-desc">Espresso-soaked ladyfingers, mascarpone cream, and cocoa dust.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="menu-card-img" aria-hidden="true">🍷</div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-item-name">House Chianti</h3>
+                <span class="menu-price">$11</span>
+              </div>
+              <p class="menu-desc">A glass of our signature Tuscan red, bold and smooth.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <h2 class="section-title">Visit Us</h2>
+        <p class="section-subtitle">We'd love to host you. Reserve a table or just say hello.</p>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true">📍</span>
+              <div>
+                <h3>Address</h3>
+                <p>128 Vine Street, Little Italy<br />New York, NY 10013</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true">📞</span>
+              <div>
+                <h3>Phone</h3>
+                <p><a href="tel:+12125550134">(212) 555-0134</a></p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon" aria-hidden="true">🕐</span>
+              <div>
+                <h3>Hours</h3>
+                <p>Mon–Thu: 11am–10pm<br />Fri–Sun: 11am–11pm</p>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+              <span class="error-msg" id="nameError" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <span class="error-msg" id="emailError" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your reservation or question..." required></textarea>
+              <span class="error-msg" id="messageError" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            <p class="form-success" id="formSuccess" role="status" hidden>Thank you! Your message has been sent. We'll be in touch soon.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 La Bella Cucina. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
